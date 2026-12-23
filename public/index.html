@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MediCare Pharmacy - medicine information and pharmacy management">
+<title>MediCare Pharmacy</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">✚</span><span>MediCare<small>PHARMACY</small></span></a>
+  <nav><a href="#medicines">Medicines</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="button button-outline" href="#admin">Admin login</a>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">YOUR LOCAL HEALTHCARE PARTNER</span><h1>Healthcare you can <em>trust.</em></h1><p>Explore our medicine catalogue and find essential healthcare products. Visit or contact our pharmacy for availability and assistance.</p><div class="hero-actions"><a class="button" href="#medicines">Explore medicines</a><a class="text-link" href="#contact">Contact the store →</a></div><div class="trust-row"><span>✓ Trusted service</span><span>✓ Pharmacist assistance</span><span>✓ Local pharmacy</span></div></div>
+ <div class="hero-art"><div class="art-circle"></div><div class="art-card"><div class="cross">✚</div><strong>Care starts here.</strong><span>Medicine · Wellness · Support</span></div><div class="art-pill">Your health matters</div></div>
+</section>
+<section class="section" id="medicines"><div class="section-heading"><div><span class="eyebrow">MEDICINE DIRECTORY</span><h2>Explore our catalogue</h2><p>Search medicine names, brands or compositions. Availability should be confirmed with the store.</p></div></div>
+<div class="search-wrap"><span>⌕</span><input id="publicSearch" placeholder="Search medicines, brands or composition..." autocomplete="off"><span class="search-hint">Catalogue search</span></div>
+<div id="publicProducts" class="product-grid"><div class="empty">Loading catalogue…</div></div>
+</section>
+<section class="section soft" id="about"><div class="two-col"><div><span class="eyebrow">ABOUT OUR PHARMACY</span><h2>Care, clarity and responsible service.</h2><p>We aim to make essential medicine information easy to find while providing responsible, pharmacist-guided service at our physical store.</p><ul class="check-list"><li>Organised medicine catalogue</li><li>Pharmacist assistance for medicine-related queries</li><li>Clear store timings and contact information</li><li>Responsible handling of prescription medicines</li></ul></div><div class="about-panel"><span class="big-cross">✚</span><h3>Here for your health</h3><p>For product availability, prescriptions and medical advice, please speak directly with the registered pharmacist.</p></div></div></section>
+<section class="section" id="contact"><div class="section-heading"><div><span class="eyebrow">VISIT OR CONTACT US</span><h2>We're here to help.</h2></div></div><div class="contact-grid"><div class="contact-card"><span class="contact-icon">⌖</span><h3>Store address</h3><p id="storeAddress">Add your pharmacy address in the website settings / source content.</p></div><div class="contact-card"><span class="contact-icon">◷</span><h3>Opening hours</h3><p>Update the store's actual opening hours before publishing.</p></div><div class="contact-card"><span class="contact-icon">☎</span><h3>Call the pharmacy</h3><p>Configure your public contact number before launch.</p></div></div></section>
+<section class="admin-section" id="admin"><div class="login-card"><div><span class="eyebrow">RESTRICTED ACCESS</span><h2>Admin sign in</h2><p>Sign in to manage products, batches, counter billing and reports.</p></div><form id="loginForm"><label>Username<input name="username" value="admin" required autocomplete="username"></label><label>Password<input name="password" type="password" placeholder="Enter admin password" required autocomplete="current-password"></label><button class="button full">Sign in to dashboard</button><p id="loginMessage" class="form-message"></p></form><small>Do not share administrator credentials.</small></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">✚</span><span>MediCare<small>PHARMACY</small></span></a><span>Medicine information only. No online ordering or delivery ordering.</span><span>© <span id="year"></span> MediCare Pharmacy</span></footer>
+<div id="adminApp" class="admin-app hidden">
+ <aside class="sidebar"><a class="brand side-brand" href="#"><span class="brand-mark">✚</span><span>MediCare<small>ADMIN CONSOLE</small></span></a><div class="side-label">WORKSPACE</div><button class="side-link active" data-view="overview">▦ &nbsp; Overview</button><button class="side-link" data-view="products">▤ &nbsp; Medicines</button><button class="side-link" data-view="inventory">▦ &nbsp; Inventory & batches</button><button class="side-link" data-view="billing">▣ &nbsp; Counter billing</button><button class="side-link" data-view="suppliers">♧ &nbsp; Suppliers</button><button class="side-link" data-view="reports">▥ &nbsp; GST & reports</button><button class="side-link" data-view="expenses">₹ &nbsp; Expenses</button><div class="sidebar-bottom"><span id="adminIdentity">Administrator</span><button id="logoutBtn" class="side-link">↪ &nbsp; Sign out</button></div></aside>
+ <section class="admin-main"><header class="admin-top"><div><span class="eyebrow">PHARMACY MANAGEMENT</span><h1 id="viewTitle">Overview</h1></div><span class="admin-chip">● System ready</span></header><div id="viewContent"></div></section>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
