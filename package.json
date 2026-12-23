@@ -1,0 +1,18 @@
+{
+  "name": "medicare-pharmacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first pharmacy catalogue, inventory, counter billing and reporting MVP",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset-admin": "node src/reset-admin.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
